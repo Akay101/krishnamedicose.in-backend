@@ -27,6 +27,7 @@ const appointmentSchema = new mongoose.Schema(
     bookingToken: { type: String, unique: true },
 
     meetingLink: { type: String },
+    utr: { type: String },
   },
   { timestamps: true }
 );
